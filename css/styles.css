@@ -173,3 +173,24 @@ footer {
         width: 80%;
     }
 }
+/* Hover effects */
+
+nav a {
+    transition: all 0.3s;
+}
+
+.hero article a {
+    transition: all 0.3s;
+}
+
+.hero article a:hover {
+    opacity: 0.7;
+}
+
+.collection li {
+    transition: all 0.3s;
+}
+
+.collection li:hover {
+    transform: scale(1.05);
+}
