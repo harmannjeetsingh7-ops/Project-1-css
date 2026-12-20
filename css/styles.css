@@ -148,10 +148,17 @@ nav li:nth-of-type(5) a.active {
     margin: 0;
     padding: 1.5rem;
     text-align: center;
+    perspective: 800px;
+    
 }
 
 .hero figure img {
     width: 100%;
+    transition: all 0.3s;
+}
+
+.hero figure img:hover {
+    transform: rotateY(10deg);
 }
 
 .hero figcaption {
@@ -166,7 +173,7 @@ nav li:nth-of-type(5) a.active {
 }
 
 .hero h1 {
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     margin: 0;
 }
 
