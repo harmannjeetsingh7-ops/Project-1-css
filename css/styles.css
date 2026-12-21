@@ -107,10 +107,6 @@ nav a {
 
 /* Navigation hover and active colours */
 
-nav a:hover, nav a.active {
-    color: white;
-}
-
 nav li:nth-of-type(1) a:hover,
 nav li:nth-of-type(1) a.active {
     background-color: #b51c26;
